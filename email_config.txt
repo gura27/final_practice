@@ -1,0 +1,3 @@
+EMAIL=guadaluperamirez.gr51@gmail.com
+APP_PASSWORD=jxkfbypsfhskrqei
+TO=guadaluperamirez.gr51@gmail.com
